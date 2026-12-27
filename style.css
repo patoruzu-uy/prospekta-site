@@ -26,8 +26,8 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 header.site{border-bottom:1px solid var(--line);background:var(--surface)}
 header.site .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline;
   justify-content:space-between;padding-top:18px;padding-bottom:18px}
-.brand{font-family:var(--display);font-size:1.35rem;font-weight:600;color:var(--ink);
-  text-decoration:none;letter-spacing:.01em}
+.brand{font-family:var(--display);font-size:1.05rem;font-weight:600;color:var(--ink);
+  text-decoration:none;letter-spacing:.04em}
 nav{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:.95rem}
 nav a{color:var(--muted);text-decoration:none}
 nav a[aria-current="page"],nav a:hover{color:var(--ink);text-decoration:underline}
